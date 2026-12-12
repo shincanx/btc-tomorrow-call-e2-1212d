@@ -6,7 +6,8 @@
 
 Entry for the make.fun bounty [BTC Tomorrow: The Sharpest One-Line Call](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76).
 
-Bounty: https://make.fun/c/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
+Bounty: https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
+Competition: https://make.fun/c/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76
 
 `main.py` writes one sentence — an exact BTC/USD closing price for tomorrow plus the single catalyst that gets it there — to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
